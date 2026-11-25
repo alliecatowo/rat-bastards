@@ -1,0 +1,7 @@
+# The capture is generated from dist/rat_bastards.gbc by capture_record.py.
+/capture/
+# Editable synthesis and mix recipes live in music/*.py.
+/music/*.wav
+/music/cue-sheet.json
+# Preview and intermediate video renders.
+/build/

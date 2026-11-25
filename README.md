@@ -4,6 +4,8 @@ A two-player Game Boy Color game for one handheld. Raid the midnight kitchen, ri
 
 **Play** with [the cartridge](dist/rat_bastards.gbc). **Edit** [the GB Studio project](project/project.gbsproj). The [verification report](verification/REPORT.md) identifies the tested ROM, emulator runs, screenshots and hardware coverage.
 
+Watch [The Midnight Job](dist/rat-bastards-trailer.mp4), the 36-second gameplay trailer. Its [editable film project](trailer/README.md) includes the artwork, music, and cartridge capture.
+
 ## At the table
 
 1. Choose **Play**. Pass the handheld to the player shown on screen and press **A** for Ready.
