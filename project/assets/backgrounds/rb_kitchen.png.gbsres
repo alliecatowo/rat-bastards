@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "78f396b2-3328-52a9-bd98-ff5845260075",
+  "name": "Midnight Kitchen",
+  "symbol": "bg_rb_kitchen",
+  "filename": "rb_kitchen.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true,
+  "tileColors": ""
+}

@@ -1,0 +1,31 @@
+{
+  "sha256": "5acf477f58232520c02a1a9af889d494c2a80f62c4a0c7873ffca265f556c567",
+  "music_muted": true,
+  "pcm_peak_by_cue": {
+    "ready": 8,
+    "launch": 11,
+    "wall": 10,
+    "hit": 10,
+    "steal": 13,
+    "pickup": 10,
+    "brake": 11,
+    "bank": 12,
+    "drain": 11,
+    "warning": 9,
+    "win": 12
+  },
+  "both_muted_peak": 0,
+  "clip_order": [
+    "ready",
+    "launch",
+    "wall",
+    "hit",
+    "steal",
+    "pickup",
+    "brake",
+    "bank",
+    "drain",
+    "warning",
+    "win"
+  ]
+}

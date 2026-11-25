@@ -1,0 +1,125 @@
+{
+  "sha256": "5acf477f58232520c02a1a9af889d494c2a80f62c4a0c7873ffca265f556c567",
+  "menus": {
+    "diagnostic": "98D4",
+    "quick_handoff_frames": 500,
+    "quick_gate_frames": 60,
+    "pause_frames_per_state": 60,
+    "muted_music_peak": 0,
+    "warning_pcm_peak": 9,
+    "screenshot_frames": {
+      "title": 220,
+      "diagnostic": 246,
+      "instructions-1": 273,
+      "instructions-2": 282,
+      "options": 416,
+      "pause": 1616
+    }
+  },
+  "gameplay": {
+    "turns": [
+      {
+        "turn": 1,
+        "ticks": 49,
+        "bank": [
+          0,
+          0
+        ],
+        "checksum": "76D8"
+      },
+      {
+        "turn": 2,
+        "ticks": 113,
+        "bank": [
+          0,
+          1
+        ],
+        "checksum": "1E0B"
+      },
+      {
+        "turn": 3,
+        "ticks": 113,
+        "bank": [
+          2,
+          1
+        ],
+        "checksum": "EB36"
+      },
+      {
+        "turn": 4,
+        "ticks": 77,
+        "bank": [
+          2,
+          1
+        ],
+        "checksum": "3958"
+      },
+      {
+        "turn": 5,
+        "ticks": 72,
+        "bank": [
+          3,
+          1
+        ],
+        "checksum": "C7ED"
+      },
+      {
+        "turn": 6,
+        "ticks": 68,
+        "bank": [
+          3,
+          4
+        ],
+        "checksum": "556B"
+      },
+      {
+        "turn": 7,
+        "ticks": 65,
+        "bank": [
+          3,
+          4
+        ],
+        "checksum": "9683"
+      },
+      {
+        "turn": 8,
+        "ticks": 125,
+        "bank": [
+          3,
+          4
+        ],
+        "checksum": "A8A2"
+      },
+      {
+        "turn": 9,
+        "ticks": 60,
+        "bank": [
+          6,
+          4
+        ],
+        "checksum": "0E3F"
+      },
+      {
+        "turn": 10,
+        "ticks": 29,
+        "bank": [
+          6,
+          7
+        ],
+        "checksum": "9D35"
+      }
+    ],
+    "rematch_frames_to_capture": 9,
+    "screenshot_frames": {
+      "handoff": 236,
+      "aim": 246,
+      "motion": 262,
+      "drain": 294,
+      "bank": 647,
+      "theft": 977,
+      "target": 1689,
+      "results": 1804,
+      "rematch": 1813
+    }
+  }
+}

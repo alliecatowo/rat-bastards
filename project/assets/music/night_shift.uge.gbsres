@@ -1,0 +1,9 @@
+{
+  "_resourceType": "music",
+  "id": "aa058aac-182f-4442-a566-bb9ea73f446e",
+  "name": "Night Shift",
+  "symbol": "music_night_shift",
+  "filename": "night_shift.uge",
+  "type": "uge",
+  "settings": {}
+}

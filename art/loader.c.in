@@ -1,0 +1,49 @@
+#include "palette.h"
+#include <string.h>
+
+/* Signed BG addressing: ids 0..127 use $9000, font 128..232 uses $8800.
+   OBJ bank 1 uses $8000, leaving room for both artwork banks. */
+#define RB_PICKUP_TILE 233u
+void rb_art_bg(uint8_t title) BANKED {
+    const uint8_t *data = title ? title_tiles : kitchen_tiles;
+    uint16_t count = title ? RB_TITLE_COUNT : RB_KITCHEN_COUNT;
+    VBK_REG = 0;
+    set_bkg_data(0, count > 128u ? 128u : (uint8_t)count, data);
+    if (count > 128u) {
+        VBK_REG = 1;
+        set_bkg_data(0, (uint8_t)(count - 128u), data + 2048u);
+    }
+    VBK_REG = 1;
+    set_bkg_tiles(0, 0, 20, 18, title ? title_attr : kitchen_attr);
+    VBK_REG = 0;
+    set_bkg_tiles(0, 0, 20, 18, title ? title_map : kitchen_map);
+    /* Engine fades source these WRAM palettes, including the initial fade. */
+    memcpy(BkgPalette, title ? title_pal : kitchen_pal, sizeof(kitchen_pal));
+    set_bkg_palette(0, 8, title ? title_pal : kitchen_pal);
+}
+void rb_art_font(void) BANKED {
+    VBK_REG = 0;
+    set_bkg_data(128u, 105u, font_tiles);
+    set_bkg_data(RB_PICKUP_TILE, 1, cheese_tile);
+}
+void rb_art_sprites(void) BANKED {
+    VBK_REG = 1;
+    set_sprite_data(0, 52, obj_tiles);
+    VBK_REG = 0;
+    memcpy(SprPalette, obj_pal, sizeof(obj_pal));
+    set_sprite_palette(0, 4, obj_pal);
+}
+void rb_art_restore(uint8_t y, uint8_t h) BANKED {
+    uint16_t off = (uint16_t)y * 20u;
+    VBK_REG = 1;
+    set_bkg_tiles(0, y, 20, h, kitchen_attr + off);
+    VBK_REG = 0;
+    set_bkg_tiles(0, y, 20, h, kitchen_map + off);
+}
+void rb_art_pad(uint8_t x, uint8_t y, uint8_t live) BANKED {
+    uint16_t off = (uint16_t)y * 20u + x;
+    VBK_REG = 1;
+    set_bkg_tile_xy(x, y, live ? RB_P_GOLD : kitchen_attr[off]);
+    VBK_REG = 0;
+    set_bkg_tile_xy(x, y, live ? RB_PICKUP_TILE : kitchen_map[off]);
+}

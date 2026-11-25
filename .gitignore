@@ -1,0 +1,11 @@
+.DS_Store
+project/build/
+project/.gbs*
+build/
+__pycache__/
+*.sav
+*.ram
+*.state
+project/save-states/
+project/artifacts/
+.ruff_cache/

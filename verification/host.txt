@@ -1,0 +1,22 @@
+S01 passed
+S02 passed
+S03 passed
+S04 passed
+S05 passed
+S06 passed
+S07 passed
+S08 passed
+S09 passed
+S10 passed
+S11 passed
+S12 passed
+S13 passed
+S14 passed
+S15 passed
+S16 passed
+S17 passed
+S18 passed
+board: 168 legal static tile centers; 24 mutually separated centers; at most 7 covered by dynamic objects
+stress seed=52415453 shots=160 impact_ticks=305 wall_ticks=391
+radius-aware guide and injected watchdog recovery passed
+native comparison fixture: 98D4

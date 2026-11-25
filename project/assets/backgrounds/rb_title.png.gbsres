@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "87c8c82b-010a-50d6-930e-abd8eafc5094",
+  "name": "Rat Bastards",
+  "symbol": "bg_rb_title",
+  "filename": "rb_title.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "autoColor": true,
+  "tileColors": ""
+}

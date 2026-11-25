@@ -1,0 +1,32 @@
+{
+  "_resourceType": "scene",
+  "id": "12f07015-0a42-504a-8d39-3f689e13ad3a",
+  "_index": 0,
+  "type": "RAT_BASTARDS",
+  "name": "Midnight Kitchen",
+  "symbol": "scene_start",
+  "x": 0,
+  "y": 0,
+  "width": 20,
+  "height": 18,
+  "backgroundId": "78f396b2-3328-52a9-bd98-ff5845260075",
+  "tilesetId": "",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "autoFadeSpeed": 0,
+  "script": [
+    {
+      "command": "EVENT_MUSIC_PLAY",
+      "id": "69128a05-eb7d-4808-8f26-2d4c26ff0bee",
+      "args": {
+        "musicId": "aa058aac-182f-4442-a566-bb9ea73f446e"
+      }
+    }
+  ],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": [],
+  "collisions": "",
+  "notes": "Fixed-camera native arena. Board, menus, and input are defined in the Rat Bastards scene plugin."
+}

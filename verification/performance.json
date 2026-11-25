@@ -1,0 +1,137 @@
+{
+  "sha256": "5acf477f58232520c02a1a9af889d494c2a80f62c4a0c7873ffca265f556c567",
+  "pyboy": "2.7.0",
+  "speed_setting": 1,
+  "cgb_clocks_per_vblank": 140448,
+  "ticks": 771,
+  "shots": [
+    {
+      "player": 1,
+      "angle": 6,
+      "ticks": 49,
+      "vblanks_between_ticks": {
+        "1": 48
+      },
+      "physics_cycles_median": 28832,
+      "physics_cycles_peak": 39164,
+      "peak_on_tick_zero_based": 21,
+      "scene_cycles_peak": 100860
+    },
+    {
+      "player": 2,
+      "angle": 28,
+      "ticks": 113,
+      "vblanks_between_ticks": {
+        "1": 112
+      },
+      "physics_cycles_median": 27988,
+      "physics_cycles_peak": 89816,
+      "peak_on_tick_zero_based": 19,
+      "scene_cycles_peak": 105232
+    },
+    {
+      "player": 1,
+      "angle": 60,
+      "ticks": 113,
+      "vblanks_between_ticks": {
+        "1": 112
+      },
+      "physics_cycles_median": 26528,
+      "physics_cycles_peak": 99124,
+      "peak_on_tick_zero_based": 19,
+      "scene_cycles_peak": 115144
+    },
+    {
+      "player": 2,
+      "angle": 41,
+      "ticks": 77,
+      "vblanks_between_ticks": {
+        "1": 76
+      },
+      "physics_cycles_median": 25176,
+      "physics_cycles_peak": 39236,
+      "peak_on_tick_zero_based": 6,
+      "scene_cycles_peak": 105144
+    },
+    {
+      "player": 1,
+      "angle": 31,
+      "ticks": 72,
+      "vblanks_between_ticks": {
+        "1": 71
+      },
+      "physics_cycles_median": 27184.0,
+      "physics_cycles_peak": 99324,
+      "peak_on_tick_zero_based": 66,
+      "scene_cycles_peak": 121724
+    },
+    {
+      "player": 2,
+      "angle": 56,
+      "ticks": 68,
+      "vblanks_between_ticks": {
+        "1": 67
+      },
+      "physics_cycles_median": 26440.0,
+      "physics_cycles_peak": 32952,
+      "peak_on_tick_zero_based": 0,
+      "scene_cycles_peak": 106900
+    },
+    {
+      "player": 1,
+      "angle": 54,
+      "ticks": 65,
+      "vblanks_between_ticks": {
+        "1": 64
+      },
+      "physics_cycles_median": 28664,
+      "physics_cycles_peak": 35812,
+      "peak_on_tick_zero_based": 23,
+      "scene_cycles_peak": 108720
+    },
+    {
+      "player": 2,
+      "angle": 19,
+      "ticks": 125,
+      "vblanks_between_ticks": {
+        "1": 124
+      },
+      "physics_cycles_median": 29800,
+      "physics_cycles_peak": 94824,
+      "peak_on_tick_zero_based": 106,
+      "scene_cycles_peak": 115316
+    },
+    {
+      "player": 1,
+      "angle": 29,
+      "ticks": 60,
+      "vblanks_between_ticks": {
+        "1": 59
+      },
+      "physics_cycles_median": 20236.0,
+      "physics_cycles_peak": 41308,
+      "peak_on_tick_zero_based": 10,
+      "scene_cycles_peak": 100656
+    },
+    {
+      "player": 2,
+      "angle": 7,
+      "ticks": 29,
+      "vblanks_between_ticks": {
+        "1": 28
+      },
+      "physics_cycles_median": 27344,
+      "physics_cycles_peak": 30072,
+      "peak_on_tick_zero_based": 14,
+      "scene_cycles_peak": 110688
+    }
+  ],
+  "quick_rotation": {
+    "aim_ticks": 480,
+    "held": "right until automatic launch",
+    "vblanks_between_aim_ticks": {
+      "1": 479
+    },
+    "scene_cycles_peak": 92864
+  }
+}

@@ -1,0 +1,10 @@
+--- a/src/core/core.c
++++ b/src/core/core.c
+@@ -34,2 +34,3 @@
+ #include "shadow.h"
++#include "rb_render.h"
+ #include "data/data_bootstrap.h"
+@@ -86,2 +87,3 @@
+                 actors_render();
++                rb_emit_oam();
+                 if (projectiles_active_head) {
