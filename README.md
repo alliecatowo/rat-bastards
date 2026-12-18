@@ -72,3 +72,7 @@ The engine owns input polling, display synchronization, shadow OAM transfer and 
 The second command replays a shot from the home setup with angle 57, high power and a brake at simulation tick 16. The report includes commands for the exact-ROM joypad, sound and sprite checks. On the title screen, **Select + Start** runs the built-in cross-compiler fixture. **B** returns to the game.
 
 The [implementation specification](RAT_BASTARDS_CODEX_SPEC.md) includes the release's tuning and integration decisions.
+
+## Licence
+
+Licensed under either of [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option.
