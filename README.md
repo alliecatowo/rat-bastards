@@ -1,5 +1,7 @@
 # Rat Bastards
 
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](LICENSE-MIT)
+
 A two-player Game Boy Color game for one handheld. Raid the midnight kitchen, ricochet off the chopping board, steal a rival's cheese, and get home with the bag.
 
 **Play** with [the cartridge](dist/rat_bastards.gbc). **Edit** [the GB Studio project](project/project.gbsproj). The [verification report](verification/REPORT.md) identifies the tested ROM, emulator runs, screenshots and hardware coverage.
